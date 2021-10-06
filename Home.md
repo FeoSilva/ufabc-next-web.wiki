@@ -1,5 +1,5 @@
 # Membros
-[Vinícius Reis](/../Vinicius-Reis.md)
+[Vinícius Reis](../Vinicius-Reis.md)
 
 # Horários
 
