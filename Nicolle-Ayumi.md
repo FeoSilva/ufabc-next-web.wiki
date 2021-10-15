@@ -3,3 +3,7 @@
 * Instalação do yarn
 * Clonagem do repositório web
 * Execução do yarn start do diretório clonado e rodar aplicação local
+
+# Sprint 2
+* Configuração do setup para aplicação local
+* Teste de redirecionamento das páginas da aplicação local e produção
