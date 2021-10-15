@@ -3,4 +3,5 @@ Configuração do setup do projeto ufabc-next-web e criação do PR com a config
 
 # Sprint 2 
 Continuação da configuração do ambiente do projeto web.
-Planejamento do fluxo da feature MPV no Figma
+
+Planejamento do layout do fluxo da feature a ser realizada no Figma do projeto.
