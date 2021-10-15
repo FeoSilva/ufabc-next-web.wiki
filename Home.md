@@ -13,9 +13,9 @@
 ## Grupo A
 
 
-## Grupo B - 
+## Grupo B
 ### Segunda às 21h, Quarta às 19h e Quinta às 21h
-* Bruna
-* Gustavo
-* Luis
-* Nicolle
+* Bruna Ishida
+* Gustavo Ueti
+* Luis Almeida
+* Nicolle Ayumi
