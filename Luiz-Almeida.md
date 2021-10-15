@@ -3,5 +3,5 @@ Configuração do setup do projeto ufabc-next-web e criação do PR com a config
 
 # Sprint 2
 Configurações de ambiente do projeto ufabc-next-web para rodar o projeto localmente.
-Planejamento do layout fluxo da feature MVP (aba de doações).
+Prototipagem do MVP: Produção do layout e fluxo da feature (aba de doações).
 
