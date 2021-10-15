@@ -4,6 +4,7 @@
 * [Egidio Henrique Paixão](https://github.com/FeoSilva/ufabc-next-web/wiki/Egidio-Henrique-Paix%C3%A3o)
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
 * [Gustavo Ueti](https://github.com/FeoSilva/ufabc-next-web/wiki/Gustavo-Ueti)
+* [Luiz Almeida](https://github.com/FeoSilva/ufabc-next-web/wiki/Luiz-Almeida)
 * [Nicolle Ayumi](https://github.com/FeoSilva/ufabc-next-web/wiki/Nicolle-Ayumi)
 * [Vinícius Reis](https://github.com/FeoSilva/ufabc-next-web/wiki/Vinicius-Reis)
 
@@ -12,4 +13,8 @@
 ## Grupo A
 
 
-## Grupo B
+## Grupo B - segunda às 21h, quarta às 19h e quinta às 21h
+* Bruna
+* Gustavo
+* Luis
+* Nicolle
