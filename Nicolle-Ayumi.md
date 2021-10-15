@@ -7,3 +7,4 @@
 # Sprint 2
 * Configuração do setup para aplicação local
 * Teste de redirecionamento das páginas da aplicação local e produção
+* Prototipagem no Figma para arrecadação
