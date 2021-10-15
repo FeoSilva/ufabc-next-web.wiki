@@ -13,7 +13,8 @@
 ## Grupo A
 
 
-## Grupo B - segunda às 21h, quarta às 19h e quinta às 21h
+## Grupo B - 
+### Segunda às 21h, Quarta às 19h e Quinta às 21h
 * Bruna
 * Gustavo
 * Luis
