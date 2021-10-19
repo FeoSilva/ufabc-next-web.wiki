@@ -1,2 +1,4 @@
 # Sprint 1
-Clonagem do repositório do projeto ufabc-next-web, criação do fork, preparação do ambiente de desenvolvimento com instalação do NVM, Node e Yarn, no Linux e no Windows. 
+Clonagem do repositório do projeto ufabc-next-web, criação do fork, preparação do ambiente de desenvolvimento com instalação do NVM, Node e Yarn, no Linux e no Windows.
+Configuração do back-end para realização de requisições no ambiente local.
+Pair programming e acompanhamento de PR, deploy em ambiente de produção
