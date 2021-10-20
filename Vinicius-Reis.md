@@ -9,3 +9,9 @@
 
 - Configurando o back-end para aceitar requisições locais para testes locais
 - Acompanhando PR e deploy em ambiente de produção
+
+# Sprint 3
+
+- Na divisão dos grupos para a pŕoxima demanda, meu grupo ficou com a criação de um novo botão com o link de uma planilha com os links dos grupos no whatsapp das disciplinas
+- Discutimos as melhores maneiras de atendermos a demanda
+- Criação do protótipo do MVP proposto
