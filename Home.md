@@ -11,7 +11,12 @@
 # Horários
 
 ## Grupo A
-
+### Segunda às 21h, Quarta às 19h e Quinta às 21h
+* Egidio Henrique Paixão
+* Fabiola Deiró
+* Vinícius Reis
+* Arthur Lima
+* Felipe Silva
 
 ## Grupo B
 ### Segunda às 21h, Quarta às 19h e Quinta às 21h
