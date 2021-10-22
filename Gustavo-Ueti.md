@@ -8,3 +8,9 @@ Nessa sprint realizamos a configuração  local do projeto, clonando o repositó
 ## Dia 11/10/2021 
 
 Nessa sprint realizamos a configuração do ambiente para conseguirmos rodar localmente, e também a prototipagem das páginas que iremos desenvolver nas próximas sprints, que serão sobre a parte de doações do next
+
+# Sprint 3
+## Dia 18/10/2021
+
+Para essa sprint, terminamos de prototipar as páginas que iremos implementar, e começamos a implementação no código realizando as primeiras alterações no front, criando a rota para a nossa página e colocando os primeiros elementos e funcionalidades em caráter de teste, criando a PR da alteração
+https://github.com/FeoSilva/ufabc-next-web/pull/1
