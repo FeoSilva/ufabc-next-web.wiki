@@ -8,3 +8,8 @@
 * Configuração do setup para aplicação local
 * Teste de redirecionamento das páginas da aplicação local e produção
 * Prototipagem no Figma para arrecadação
+
+# Sprint 3
+* Prototipagem no Figma para versão mobile
+* Download do Docker
+* Testes locais para implantação de modal
