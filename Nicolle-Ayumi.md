@@ -13,3 +13,8 @@
 * Prototipagem no Figma para versão mobile
 * Download do Docker
 * Testes locais para implantação de modal
+
+# Sprint 4
+* Utilização do EasyRetro
+* Definição de tarefas por membro
+* Testes locais complementares ao da Sprint 3
