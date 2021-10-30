@@ -3,6 +3,7 @@
 * [Bruna Ishida](https://github.com/FeoSilva/ufabc-next-web/wiki/Bruna-Ishida)
 * [Egidio Henrique Paixão](https://github.com/FeoSilva/ufabc-next-web/wiki/Egidio-Henrique-Paix%C3%A3o)
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
+* [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)
 * [Gustavo Ueti](https://github.com/FeoSilva/ufabc-next-web/wiki/Gustavo-Ueti)
 * [Luiz Almeida](https://github.com/FeoSilva/ufabc-next-web/wiki/Luiz-Almeida)
 * [Nicolle Ayumi](https://github.com/FeoSilva/ufabc-next-web/wiki/Nicolle-Ayumi)
