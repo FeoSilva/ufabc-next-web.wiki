@@ -15,3 +15,7 @@
 - Na divisão dos grupos para a pŕoxima demanda, meu grupo ficou com a criação de um novo botão com o link de uma planilha com os links dos grupos no whatsapp das disciplinas
 - Discutimos as melhores maneiras de atendermos a demanda
 - Criação do protótipo do MVP proposto
+
+# Sprint 4
+- Não pude participar de uma das reuniões com o time, por conta de um comprimisso pessoal, então, pedi uma tarefa ao grupo, e me foi passada a criação do botão no menu lateral da aplicação
+- A solução foi implementada, porém, não pude testar pois não consegui executar a aplicação localmente, em minha máquina
