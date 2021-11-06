@@ -14,3 +14,14 @@ Nessa sprint realizamos a configuração do ambiente para conseguirmos rodar loc
 
 Para essa sprint, terminamos de prototipar as páginas que iremos implementar, e começamos a implementação no código realizando as primeiras alterações no front, criando a rota para a nossa página e colocando os primeiros elementos e funcionalidades em caráter de teste, criando a PR da alteração
 https://github.com/FeoSilva/ufabc-next-web/pull/1
+
+# Sprint 4
+## Dia 25/10/2021
+
+Nesta sprint, continuamos com o desenvolvimento da prototipação da página de doação, estruturando como a página se comportaria em mobile, prestando mais atenção no caráter responsivo da aplicação. Além disso, estudamos mais sobre a biblioteca que o projeto utiliza no framework.
+
+# Sprint 5
+## Dia 01/11/2021
+
+Nesta sprint, com a utilização da biblioteca que anteriormente estudamos, montamos o botão o botão de doação na página, e estamos estruturando o dialog que irá aparecer após o clique no botão
+https://github.com/FeoSilva/ufabc-next-web/pull/16
