@@ -19,4 +19,4 @@ Realização da retrospectiva e separação de issues a serem realizadas pelos t
 Continuação da prototipação da página de doação, agora para a versão mobile.
 
 # Sprint 5
-Iniciação das implementações da página de doação, e abertura do (PR)[https://github.com/FeoSilva/ufabc-next-web/pull/17] com a adição do dialog com os dados da conta para o pix.
+Iniciação das implementações da página de doação, e abertura do [PR](https://github.com/FeoSilva/ufabc-next-web/pull/17) com a adição do dialog com os dados da conta para o pix.
