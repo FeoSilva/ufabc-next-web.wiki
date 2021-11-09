@@ -9,4 +9,12 @@ Prototipagem do MVP: Produção do layout e fluxo da feature (aba de doações).
 Finalização e ajustes dos layouts feitos no sigma;
 Inicio da implementação do código, mais no sentido de testando e se familiarizando com o código e sua organização.
 
+# Sprint 4
+Fizemos a retrospectiva das atividades até aqui, e planejamos a próxima sprint, separando as tarefas pra cada pessoa. 
+Ajustes na prototipação da pagina de doação do APP
+
+# Sprint 5
+Finalização da aba de prototipação da pagina de doação no APP.
+Coloquei uma licença pro projeto, como recomendado pelo professor.
+
 
