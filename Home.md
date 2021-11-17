@@ -11,14 +11,26 @@
 
 # Sprints
 
-## Sprint 1 (06/10 - 11/10)
-## Sprint 1 (06/10 - 11/10)
-## Sprint 1 (06/10 - 11/10)
-## Sprint 1 (06/10 - 11/10)
-## Sprint 1 (06/10 - 11/10)
+> Sprints semanais, com 2 subgrupos
+### Sprint 1 (06/10 - 10/10)
+### Sprint 2 (11/10 - 17/10)
+### Sprint 3 (18/10 - 26/10)
+
+
+> Sprints quinzenais, time unificado
+### Sprint 4 (27/10 - 10/11)
+### Sprint 5 (11/11 - 24/11)
+### Sprint 6 (25/11 - 08/12) (Última Sprint*)
+\* Em caso excepcional, pode haver uma sprint adicional com término em 15/12
 
 # Horários
+> A partir de 27/10
+## Grupo Unificado
+### Segunda às 21h, Quarta às 19h e Quinta às 21h
 
+***
+
+> Abaixo foi vigente até 26/10
 ## Grupo A
 ### Segunda às 21h, Quarta às 19h e Quinta às 21h
 * Egidio Henrique Paixão
