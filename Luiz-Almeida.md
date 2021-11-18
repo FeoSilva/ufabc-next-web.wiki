@@ -17,4 +17,5 @@ Ajustes na prototipação da pagina de doação do APP
 Finalização da aba de prototipação da pagina de doação no APP.
 Coloquei uma licença pro projeto, como recomendado pelo professor.
 
-
+# Sprint 6
+Inicialização do layout da aba Planejamento e do simulador CR/CA
