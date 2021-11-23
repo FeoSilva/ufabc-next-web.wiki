@@ -18,7 +18,9 @@
 * Utilização do EasyRetro
 * Definição de tarefas por membro
 * Testes locais complementares ao da Sprint 3
-
-# Sprint 5
 * Realização da task no Figma (painel de doações com informações de gastos)
 * Acompanhamento da task realizada pela Bruna para aprendizado
+
+# Sprint 5
+* Continuação da task de painel de doações
+* Realização da task do planejamento/simulador CR/CA
