@@ -13,10 +13,16 @@ Estudo do código e entendimento de onde entraria a implementação.
 
 Adição do primeiro [PR](https://github.com/FeoSilva/ufabc-next-web/pull/1) com a implementação da rota da nova página e o botão no menu.
 
-# Sprint 4 
+# Sprint 4 (27/10 - 10/11)
 Realização da retrospectiva e separação de issues a serem realizadas pelos times.
 
 Continuação da prototipação da página de doação, agora para a versão mobile.
 
-# Sprint 5
 Iniciação das implementações da página de doação, e abertura do [PR](https://github.com/FeoSilva/ufabc-next-web/pull/17) com a adição do dialog com os dados da conta para o pix.
+
+# Sprint 5 (11/11 - 24/11)
+Planejamento das próximas entregas
+Iniciação da prototipação do simulador de CR/CP
+
+# Sprint 6 (25/11 - 08/12)
+Início da implementação do simulador
