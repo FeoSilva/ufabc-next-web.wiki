@@ -23,4 +23,8 @@
 
 # Sprint 5
 * Continuação da task de painel de doações
-* Realização da task do planejamento/simulador CR/CA
+* Realização da task de prototipação do planejamento/simulador CR/CA no Figma
+
+# Sprint 6
+* Continuação da task de prototipação do planejamento/simulador CR/CA no Figma
+* Teste de componentes no Vue
