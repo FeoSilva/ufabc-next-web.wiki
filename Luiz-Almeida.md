@@ -12,10 +12,13 @@ Inicio da implementação do código, mais no sentido de testando e se familiari
 # Sprint 4
 Fizemos a retrospectiva das atividades até aqui, e planejamos a próxima sprint, separando as tarefas pra cada pessoa. 
 Ajustes na prototipação da pagina de doação do APP
-
-# Sprint 5
 Finalização da aba de prototipação da pagina de doação no APP.
 Coloquei uma licença pro projeto, como recomendado pelo professor.
 
+# Sprint 5
+Inicialização do layout da aba Planejamento e do simulador CR/CA.
+Finalização da prototipação.
+Sparação da historia inincial separa para essa sprint.
+
 # Sprint 6
-Inicialização do layout da aba Planejamento e do simulador CR/CA
+Realização da tesc de trocar o check de concluida disciplina pela nota que o aluno passou.
