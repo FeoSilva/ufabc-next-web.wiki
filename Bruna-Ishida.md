@@ -1,12 +1,12 @@
-# Sprint 1
+# Sprint 1 (06/10 - 10/10)
 Configuração do setup do projeto ufabc-next-web e criação do PR com a configuração de um novo comando para rodar o projeto localmente com as envs de produção (yarn start-prod)
 
-# Sprint 2 
+# Sprint 2 (11/10 - 17/10) 
 Continuação da configuração do ambiente do projeto web.
 
 Planejamento do layout do fluxo da feature a ser realizada no Figma do projeto.
 
-# Sprint 3
+# Sprint 3 (18/10 - 26/10)
 Planejamento do layout em mobile no Figma.
 
 Estudo do código e entendimento de onde entraria a implementação.
