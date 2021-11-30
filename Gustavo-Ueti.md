@@ -16,12 +16,16 @@ Para essa sprint, terminamos de prototipar as páginas que iremos implementar, e
 https://github.com/FeoSilva/ufabc-next-web/pull/1
 
 # Sprint 4
-## Dia 25/10/2021
 
 Nesta sprint, continuamos com o desenvolvimento da prototipação da página de doação, estruturando como a página se comportaria em mobile, prestando mais atenção no caráter responsivo da aplicação. Além disso, estudamos mais sobre a biblioteca que o projeto utiliza no framework.
 
-# Sprint 5
-## Dia 01/11/2021
-
 Nesta sprint, com a utilização da biblioteca que anteriormente estudamos, montamos o botão o botão de doação na página, e estamos estruturando o dialog que irá aparecer após o clique no botão
 https://github.com/FeoSilva/ufabc-next-web/pull/16
+
+
+# Sprint 5
+
+Planejamento da funcionalidade do CP/CR no figma, prototipação da página e dos componentes
+
+# Sprint 6
+Continuação da prototipação da funcionalidade do CP/CR, e começo de aplicação do protótipo no código do projeto
