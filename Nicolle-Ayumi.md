@@ -28,3 +28,5 @@
 # Sprint 6
 * Continuação da task de prototipação do planejamento/simulador CR/CA no Figma
 * Teste de componentes no Vue
+* Criação do modal para selecionar matéria e conceito no planejamento
+* Configuração do slider
