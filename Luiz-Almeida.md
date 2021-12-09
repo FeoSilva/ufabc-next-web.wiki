@@ -22,3 +22,6 @@ Sparação da historia inincial separa para essa sprint.
 
 # Sprint 6
 Realização da tesc de trocar o check de concluida disciplina pela nota que o aluno passou.
+Implementação no Front para adicionar os botões de adicionar disciplinas e e quadrimestre 
+Implementação de Quadrimestre simulado estatico para tomarmos como base
+Inicio do algoritmo para implementar e pegada das materias
