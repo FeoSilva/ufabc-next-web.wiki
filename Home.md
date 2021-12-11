@@ -1,3 +1,5 @@
+# Apresentação
+
 # Membros
 * [Arthur Lima](https://github.com/FeoSilva/ufabc-next-web/wiki/Arthur-Lima)
 * [Bruna Ishida](https://github.com/FeoSilva/ufabc-next-web/wiki/Bruna-Ishida)
@@ -9,39 +11,46 @@
 * [Nicolle Ayumi](https://github.com/FeoSilva/ufabc-next-web/wiki/Nicolle-Ayumi)
 * [Vinícius Reis](https://github.com/FeoSilva/ufabc-next-web/wiki/Vinicius-Reis)
 
+## Dinâmica de Trabalho
+* Primeiras Sprints semanais e padronizado formato quinzenal;
+* Planning para cada sprint, decidindo priorização, owners e granularidade das issues;
+* 2 retrospectivas ao longo do projeto (1 na metade do quad e 1 ao final);
+* Explorado diferentes formas de desenvolvimento, como _mob_ e pair programming;
+* 2 a 3 encontros semanais;
+	* Segunda às 21h
+	* Quarta às 19h
+	* Quinta às 21h
+* Uso do Github Projects para gestão das sprints e follow das atividades WIP;
+
 # Sprints
 
 > Sprints semanais, com 2 subgrupos
 ### Sprint 1 (06/10 - 10/10)
+* Definição da dinâmica de trabalho.
+* Entendimento da estrutura do projeto.
+* Identificação das hardskills dos team members.
+* Configuração do setup do projeto.
+* Explicação das tecnologias utilizadas.
 ### Sprint 2 (11/10 - 17/10)
+* Definição das principais features a serem entregues ao longo do projeto.
+* Continuação da configuração do setup do projeto.
+* Prototipagem no Figma.
+* Teste do redirecionamento das páginas da aplicação local e produção.
 ### Sprint 3 (18/10 - 26/10)
-
+* Estudo do código e entendimento das implementações a serem realizadas.
+* Criação do protótipo do MVP.
+* Criação do kanban e as issues no repositório do projeto (Aba project).
+* Prototipagem no Figma para versão mobile.
 
 > Sprints quinzenais, time unificado
 ### Sprint 4 (27/10 - 10/11)
 ### Sprint 5 (11/11 - 24/11)
-### Sprint 6 (25/11 - 08/12) (Última Sprint*)
-\* Em caso excepcional, pode haver uma sprint adicional com término em 15/12
+### Sprint 6 (25/11 - 08/12)
 
-# Horários
-> A partir de 27/10
-## Grupo Unificado
-### Segunda às 21h, Quarta às 19h e Quinta às 21h
-
-***
-
-> Abaixo foi vigente até 26/10
-## Grupo A
-### Segunda às 21h, Quarta às 19h e Quinta às 21h
-* Egidio Henrique Paixão
-* Fabiola Deiró
-* Vinícius Reis
-* Arthur Lima
-* Felipe Silva
-
-## Grupo B
-### Segunda às 21h, Quarta às 19h e Quinta às 21h
-* Bruna Ishida
-* Gustavo Ueti
-* Luis Almeida
-* Nicolle Ayumi
+## Resultados
+* :warning: XX issues concluídas
+* 4 milestones concluídos
+	* Grupos de whatsapp para próximos quads
+	* Doação
+	* Simulador de CR / :warning: CA
+	* Planejamento de grade
