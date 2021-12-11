@@ -83,3 +83,4 @@
 	* Doação
 	* Simulador de CR / :warning: CA
 	* Planejamento de grade
+	* Atribuição de código de licença ao projeto
