@@ -4,6 +4,9 @@
 * [Arthur Lima](https://github.com/FeoSilva/ufabc-next-web/wiki/Arthur-Lima)
 * [Bruna Ishida](https://github.com/FeoSilva/ufabc-next-web/wiki/Bruna-Ishida)
 * [Egidio Henrique Paixão](https://github.com/FeoSilva/ufabc-next-web/wiki/Egidio-Henrique-Paix%C3%A3o)
+	* Construção de API backend :warning:
+	* Organização do backlog e plannings
+	* Coach
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
 * [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)
 * [Gustavo Ueti](https://github.com/FeoSilva/ufabc-next-web/wiki/Gustavo-Ueti)
@@ -25,17 +28,20 @@
 # Sprints
 
 > Sprints semanais, com 2 subgrupos
+
 ### Sprint 1 (06/10 - 10/10)
 * Definição da dinâmica de trabalho.
 * Entendimento da estrutura do projeto.
 * Identificação das hardskills dos team members.
 * Configuração do setup do projeto.
 * Explicação das tecnologias utilizadas.
+
 ### Sprint 2 (11/10 - 17/10)
 * Definição das principais features a serem entregues ao longo do projeto.
 * Continuação da configuração do setup do projeto.
 * Prototipagem no Figma.
 * Teste do redirecionamento das páginas da aplicação local e produção.
+
 ### Sprint 3 (18/10 - 26/10)
 * Estudo do código e entendimento das implementações a serem realizadas.
 * Criação do protótipo do MVP.
@@ -43,10 +49,33 @@
 * Prototipagem no Figma para versão mobile.
 
 > Sprints quinzenais, time unificado
-### Sprint 4 (27/10 - 10/11)
-### Sprint 5 (11/11 - 24/11)
-### Sprint 6 (25/11 - 08/12)
 
+### Sprint 4 (27/10 - 10/11)
+* Execução das issues abertas.
+* Testes locais complementares ao da Sprint 3.
+* Continuação da prototipação da página de doação para a versão mobile.
+* Criação da planilha excel com as turmas/disciplinas do próximo quadrimestre.
+* Início da implementação da página de doação e adição do dialog explicando sobre a doação.
+* Criação de um link dinâmico do ufabc next para o google docs.
+* Implementação do atalho para os grupos do Whatsapp das disciplinas.
+* Definição da licença utilizada no projeto.
+
+* ### Sprint 5 (11/11 - 24/11)
+* Abertura de novas issues.
+* Ajuste da planilha de disciplinas com chamada automática para o rebrandly.
+* Criação de rotas de API para simular CR/CA dos quadrimestres.
+* Prototipagem da tela de simulação de CR/CA.
+* Criação do backend que grava e consulta pós BI de interesse.
+* Alteração do check para nota obtida na disciplina. * Preenchimento da planilha com disciplinas restantes para aba de planejamento. 
+
+### Sprint 6 (25/11 - 08/12) 
+* Término das issues em aberto.
+* Implementação da tela de simulação de CR/CA.
+* Criação do modal para selecionar matéria e conceito no planejamento.
+* Adição da estrutura de dados da simulação CR/CA. 
+* Integração do front-end com as API's.
+* Criação do componente de quadrimestre previsto.
+* 
 ## Resultados
 * :warning: XX issues concluídas
 * 4 milestones concluídos
