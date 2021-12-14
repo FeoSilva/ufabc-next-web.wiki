@@ -16,11 +16,11 @@
 	* Auxílio na implementação do atalho para os grupos do Whatsapp das disciplinas
 	* Ajuste da planilha de disciplinas com chamada automática para o rebrandly
 * [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)<br />
-        * Disseminação do conhecimento do projeto para os outros integrantes<br />
-        * Ajustes no setup para rodar o projeto localmente<br />
-        * Auxílio para criação das telas de doação<br />
-        * Retoques na funcionalidade de gerar grupos do Whatsapp<br />
-        * Finalização da funcionalidade de planejamento<br />
+	* Disseminação do conhecimento do projeto para os outros integrantes<br />
+	* Ajustes no setup para rodar o projeto localmente<br />
+	* Auxílio para criação das telas de doação<br />
+	* Retoques na funcionalidade de gerar grupos do Whatsapp<br />
+	* Finalização da funcionalidade de planejamento<br />
 * [Gustavo Ueti](https://github.com/FeoSilva/ufabc-next-web/wiki/Gustavo-Ueti)
 	* Planejamento no Figma para doação e simulador CP/CR
 	* Implementação do modal e botão de doação
@@ -35,8 +35,8 @@
 	* Implementação do modal e botão de doação
 	* Implementação do modal de adição de matéria
 * [Vinícius Reis](https://github.com/FeoSilva/ufabc-next-web/wiki/Vinicius-Reis)
-        * Implementação do atalho para os grupos do Whatsapp das disciplinas
-        * Implementação das rotas na API de CRUD das simulações de CR/CA
+	* Implementação do atalho para os grupos do Whatsapp das disciplinas
+	* Implementação das rotas na API de CRUD das simulações de CR/CA
 
 ## Dinâmica de Trabalho
 * Primeiras Sprints semanais e padronizado formato quinzenal;
