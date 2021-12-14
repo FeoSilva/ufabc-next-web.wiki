@@ -89,10 +89,10 @@
 * Adição da estrutura de dados da simulação CR/CA. 
 * Integração do front-end com as API's.
 * Criação do componente de quadrimestre previsto.
-* 
+
 ## Resultados
 * 11 issues concluídas (+3 em revisão)
-* 4 milestones concluídos
+* 5 milestones concluídos
 	* Grupos de whatsapp para próximos quads
 	* Doação
 	* Atribuição de código de licença ao projeto
