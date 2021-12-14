@@ -7,8 +7,9 @@
 	* Implementação do modal e botão de doação
 	* Implementação do botão para adicionar quadrimestre e matéria
 * [Egidio Henrique Paixão](https://github.com/FeoSilva/ufabc-next-web/wiki/Egidio-Henrique-Paix%C3%A3o)
-	* Construção de API backend :warning:
+	* Construção de API backend
 	* Organização do backlog e plannings
+	* Categorização dos projetos pedagógicos para feature de planejamento acadêmico
 	* Coach
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
 * [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)
