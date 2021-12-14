@@ -12,7 +12,7 @@
 	* Categorização dos projetos pedagógicos para feature de planejamento acadêmico
 	* Coach
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
-* [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)
+* [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)<br />
         * Disseminação do conhecimento do projeto para os outros integrantes<br />
         * Ajustes no setup para rodar o projeto localmente<br />
         * Auxílio para criação das telas de doação<br />
