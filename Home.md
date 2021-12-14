@@ -91,10 +91,11 @@
 * Criação do componente de quadrimestre previsto.
 * 
 ## Resultados
-* :warning: XX issues concluídas
+* 11 issues concluídas (+3 em revisão)
 * 4 milestones concluídos
 	* Grupos de whatsapp para próximos quads
 	* Doação
-	* Simulador de CR / :warning: CA
-	* Planejamento de grade
 	* Atribuição de código de licença ao projeto
+	* Simulador de CR/CA
+	* Planejamento de grade
+
