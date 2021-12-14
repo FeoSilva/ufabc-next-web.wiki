@@ -13,6 +13,11 @@
 	* Coach
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
 * [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)
+        * Disseminação do conhecimento do projeto para os outros integrantes
+        * Ajustes no setup para rodar o projeto localmente
+        * Auxílio para criação das telas de doação
+        * Retoques na funcionalidade de gerar grupos do Whatsapp
+        * Finalização da funcionalidade de planejamento
 * [Gustavo Ueti](https://github.com/FeoSilva/ufabc-next-web/wiki/Gustavo-Ueti)
 	* Planejamento no Figma para doação e simulador CP/CR
 	* Implementação do modal e botão de doação
