@@ -24,3 +24,7 @@
 - Após dividirmos as tasks, fiquei com a [task](https://github.com/FeoSilva/ufabc-next-web/projects/1#card-72647277), para criar as rotas e tabelas no servidor para o CRUD de simulações
 - Foi implementada a primeira versão, porém, não foi possivel testar, pois não consegui rodar o projeto local
 - Segue o link para o [commit](https://github.com/vini-reis/ufabc-next-server/commit/be9fbc9894f28c33304f3182699a38737f40f947)
+
+# Sprint 6
+- Feito o [pull request](https://github.com/ufabc-next/ufabc-next-server/pull/108#pullrequestreview-829635371) da tarefa da sprint anterior
+- Após revisão do Felipe a task da sprint anterior não precisava de grandes ajustes, então, finalizamos as tarefas dessas sprint
