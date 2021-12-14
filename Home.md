@@ -20,6 +20,7 @@
 	* Planejamento no Figma para doação e simulador CP/CR
 	* Implementação do modal e botão de doação
 	* Implementação do botão para adicionar quadrimestre e matéria
+	* Adição de licença
 * [Nicolle Ayumi](https://github.com/FeoSilva/ufabc-next-web/wiki/Nicolle-Ayumi)
 	* Planejamento no Figma para doação e simulador CP/CR
 	* Implementação do modal e botão de doação
