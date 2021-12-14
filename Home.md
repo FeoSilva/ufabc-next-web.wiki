@@ -13,8 +13,8 @@
 	* Coach
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
 	* Criação do link dinâmico do ufabc next para o google docs
-        * Auxílio na implementação do atalho para os grupos do Whatsapp das disciplinas
-        * Ajuste da planilha de disciplinas com chamada automática para o rebrandly
+	* Auxílio na implementação do atalho para os grupos do Whatsapp das disciplinas
+	* Ajuste da planilha de disciplinas com chamada automática para o rebrandly
 * [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)<br />
         * Disseminação do conhecimento do projeto para os outros integrantes<br />
         * Ajustes no setup para rodar o projeto localmente<br />
