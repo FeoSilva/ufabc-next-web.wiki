@@ -3,6 +3,9 @@
 # Membros
 * [Arthur Lima](https://github.com/FeoSilva/ufabc-next-web/wiki/Arthur-Lima)
 * [Bruna Ishida](https://github.com/FeoSilva/ufabc-next-web/wiki/Bruna-Ishida)
+	* Planejamento no Figma para doação e simulador CP/CR
+	* Implementação do modal e botão de doação
+	* Implementação do botão para adicionar quadrimestre e matéria
 * [Egidio Henrique Paixão](https://github.com/FeoSilva/ufabc-next-web/wiki/Egidio-Henrique-Paix%C3%A3o)
 	* Construção de API backend :warning:
 	* Organização do backlog e plannings
@@ -10,8 +13,17 @@
 * [Fabiola Deiró](https://github.com/FeoSilva/ufabc-next-web/wiki/Fabiola-Deir%C3%B3)
 * [Felipe Oliveira Silva](https://github.com/FeoSilva/ufabc-next-web/wiki/Felipe-Oliveira-Silva)
 * [Gustavo Ueti](https://github.com/FeoSilva/ufabc-next-web/wiki/Gustavo-Ueti)
+	* Planejamento no Figma para doação e simulador CP/CR
+	* Implementação do modal e botão de doação
+	* Implementação do modal de adição de matéria
 * [Luiz Almeida](https://github.com/FeoSilva/ufabc-next-web/wiki/Luiz-Almeida)
+	* Planejamento no Figma para doação e simulador CP/CR
+	* Implementação do modal e botão de doação
+	* Implementação do botão para adicionar quadrimestre e matéria
 * [Nicolle Ayumi](https://github.com/FeoSilva/ufabc-next-web/wiki/Nicolle-Ayumi)
+	* Planejamento no Figma para doação e simulador CP/CR
+	* Implementação do modal e botão de doação
+	* Implementação do modal de adição de matéria
 * [Vinícius Reis](https://github.com/FeoSilva/ufabc-next-web/wiki/Vinicius-Reis)
 
 ## Dinâmica de Trabalho
