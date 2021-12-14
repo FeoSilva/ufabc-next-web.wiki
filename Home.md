@@ -74,7 +74,7 @@
 * Implementação do atalho para os grupos do Whatsapp das disciplinas.
 * Definição da licença utilizada no projeto.
 
-* ### Sprint 5 (11/11 - 24/11)
+### Sprint 5 (11/11 - 24/11)
 * Abertura de novas issues.
 * Ajuste da planilha de disciplinas com chamada automática para o rebrandly.
 * Criação de rotas de API para simular CR/CA dos quadrimestres.
