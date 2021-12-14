@@ -35,6 +35,8 @@
 	* Implementação do modal e botão de doação
 	* Implementação do modal de adição de matéria
 * [Vinícius Reis](https://github.com/FeoSilva/ufabc-next-web/wiki/Vinicius-Reis)
+        * Implementação do atalho para os grupos do Whatsapp das disciplinas
+        * Implementação das rotas na API de CRUD das simulações de CR/CA
 
 ## Dinâmica de Trabalho
 * Primeiras Sprints semanais e padronizado formato quinzenal;
