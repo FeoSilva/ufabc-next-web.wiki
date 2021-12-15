@@ -105,10 +105,10 @@
 
 ## Resultados
 * 11 issues concluídas (+3 em revisão)
-* 5 milestones concluídos
-	* Grupos de whatsapp para próximos quads
-	* Doação
-	* Atribuição de código de licença ao projeto
-	* Simulador de CR/CA
-	* Planejamento de grade
+* 3 milestones concluídos e 2 milestones pendentes
+	* Grupos de whatsapp para próximos quads (concluído)
+	* Doação (concluído)
+	* Atribuição de código de licença ao projeto (concluído)
+	* Simulador de CR/CA (pendente)
+	* Planejamento de grade (pendente)
 
