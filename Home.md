@@ -2,6 +2,9 @@
 
 # Membros
 * [Arthur Lima](https://github.com/FeoSilva/ufabc-next-web/wiki/Arthur-Lima)
+	* Criação de script para criação da planilha com as matérias, professores e grupos de whatsapp
+	* Ajuste e atualização de planilha com matérias e créditos para a feature de planejamento
+	* Criação do design da nova interface da home do UFABC Next
 * [Bruna Ishida](https://github.com/FeoSilva/ufabc-next-web/wiki/Bruna-Ishida)
 	* Planejamento no Figma para doação e simulador CP/CR
 	* Implementação do modal e botão de doação
